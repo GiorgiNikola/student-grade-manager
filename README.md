@@ -13,7 +13,7 @@ Project is about managing student grades, it utilizes core java in every aspect 
 1. HashMap for O(1) student lookup by id
 2. Java Streams - filter,map,sorted,collect,groupingBy,partitioningBy,average,min,max
 3. Custom exception handling
-4. Optional fo null safe retrieval
+4. Optional for null safe retrieval
 5. Unmodifiable collections for defensive programming
 6. Java data structures Map and List
 7. equals() and hashCode() override based on id field
